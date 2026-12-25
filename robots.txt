@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://munersdotcom.github.io/acikeloguz/sitemap.xml
